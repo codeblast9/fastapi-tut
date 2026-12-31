@@ -1,0 +1,7 @@
+pandas
+SQLAlchemy
+pydantic
+fastapi[standard]
+slowapi
+pyjwt
+pwdlib[argon2]
