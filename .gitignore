@@ -1,5 +1,5 @@
 .env
 
-env/
+VENV/
 
 _pycache__/
